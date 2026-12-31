@@ -1,12 +1,14 @@
-<img src="./LinkedIn cover - 3.png" width="100%" alt="Aditya Anavekar, Product Designer: AI builder, complex workflows, design systems" />
+<a href="https://www.adityaanavekar.com"><img src="./images/banner.jpg" width="100%" alt="I design it. Then I build it. Aditya Anavekar, product designer and AI builder, adityaanavekar.com" /></a>
 
 # Hi, I'm Aditya
 
-**A product designer who ships in code.** I design AI, research and workflow products, then build them myself: native Mac apps in Swift and Python, web products in Next.js and TypeScript, and agent tools for designers who build with AI.
+**Product designer & AI builder.** I design AI and workflow products people can understand, test, and trust, then build my own tools in code: native Mac apps in Swift and Python, web products in Next.js and TypeScript, and agent tools for designers who build with AI.
 
-Currently a Product Designer at JuriCloud (legal AI) and YPCommunities, based in San Francisco. MS in Human-Computer Interaction from RIT, BTech in Computer Science.
+Currently a Product Designer at JuriCloud (legal AI) and YPCommunities, based in the San Francisco Bay Area. MS in Human-Computer Interaction from RIT, BTech in Computer Science from VIT.
 
-[Portfolio](https://adityaanavekar.design) · [LinkedIn](https://linkedin.com/in/aditya-anavekar)
+🟢 **Available for full-time** Product Designer and Design Engineer roles.
+
+[Portfolio](https://www.adityaanavekar.com) · [Resume](https://www.adityaanavekar.com/resume) · [LinkedIn](https://www.linkedin.com/in/aditya-anavekar/)
 
 ---
 
@@ -48,9 +50,9 @@ Currently a Product Designer at JuriCloud (legal AI) and YPCommunities, based in
 
 | Project | What I did | |
 |---|---|---|
-| **The Best Chemicals** | Designed and built a live e-commerce store and admin dashboard end to end: Next.js, TypeScript, Supabase, Stripe, Resend | [Live site](https://thebestchemicals.com) · [Case study](https://adityaanavekar.design/bestchemicals) |
-| **JuriCloud** | Turning a generic legal-AI chat into an evidence-first research workspace, with clearer citations and uncertainty | [Case study](https://adityaanavekar.design/juricloud) |
-| **Chromascribe** | Designed and developed an interactive research visualization tool, with 48% faster data discovery for qualitative researchers | [Case study](https://adityaanavekar.design/chroma) |
+| **The Best Chemicals** | Designed and built a live e-commerce store and admin dashboard end to end: Next.js, TypeScript, Supabase, Stripe, Resend | [Live site](https://thebestchemicals.com) · [Case study](https://www.adityaanavekar.com/work/bestchemicals) |
+| **JuriCloud** | Turning a generic legal-AI chat into an evidence-first research workspace, with clearer citations and uncertainty | [Case study](https://www.adityaanavekar.com/work/juricloud) |
+| **ChromaScribe** | Designed and developed an interactive research visualization tool, with 48% faster data discovery for qualitative researchers | [Case study](https://www.adityaanavekar.com/work/chromascribe) |
 
 ---
 
